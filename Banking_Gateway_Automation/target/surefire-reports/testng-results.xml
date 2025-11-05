@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-05T14:54:56 IST" name="BankingGateway SDD Suite" finished-at="2025-11-05T14:55:06 IST" duration-ms="9890">
+    <groups>
+    </groups>
+    <test started-at="2025-11-05T14:54:56 IST" name="Full SDD Flow" finished-at="2025-11-05T14:55:06 IST" duration-ms="9890">
+      <class name="com.rebellag.gateway.tests.FlowSDDTest">
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:com.rebellag.gateway.tests.FlowSDDTest@74ea2410]" started-at="2025-11-05T14:54:56 IST" name="setup" finished-at="2025-11-05T14:54:57 IST" duration-ms="423" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[src/test/resources/uat-sdd.env.json]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="obtainToken()[pri:1, instance:com.rebellag.gateway.tests.FlowSDDTest@74ea2410]" started-at="2025-11-05T14:54:57 IST" name="obtainToken" finished-at="2025-11-05T14:55:03 IST" duration-ms="6374" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- obtainToken -->
+        <test-method signature="uploadPain008()[pri:2, instance:com.rebellag.gateway.tests.FlowSDDTest@74ea2410]" started-at="2025-11-05T14:55:03 IST" name="uploadPain008" finished-at="2025-11-05T14:55:05 IST" duration-ms="1432" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- uploadPain008 -->
+        <test-method signature="notifySDD()[pri:3, instance:com.rebellag.gateway.tests.FlowSDDTest@74ea2410]" started-at="2025-11-05T14:55:05 IST" name="notifySDD" finished-at="2025-11-05T14:55:05 IST" depends-on-methods="com.rebellag.gateway.tests.FlowSDDTest.uploadPain008" duration-ms="699" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- notifySDD -->
+        <test-method signature="downloadViaPost()[pri:4, instance:com.rebellag.gateway.tests.FlowSDDTest@74ea2410]" started-at="2025-11-05T14:55:05 IST" name="downloadViaPost" finished-at="2025-11-05T14:55:06 IST" depends-on-methods="com.rebellag.gateway.tests.FlowSDDTest.notifySDD" duration-ms="723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- downloadViaPost -->
+      </class> <!-- com.rebellag.gateway.tests.FlowSDDTest -->
+    </test> <!-- Full SDD Flow -->
+  </suite> <!-- BankingGateway SDD Suite -->
+</testng-results>

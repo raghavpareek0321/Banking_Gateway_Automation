@@ -1,0 +1,43 @@
+<div>POST to https://xaplus-banking-gateway-uat.rebellapp.com/api/notify/file-upload</div>
+
+    <h4>Body</h4>
+    <div>
+    <pre class="preformated-text">
+{
+    &quot;target&quot;: &quot;DB&quot;,
+    &quot;type&quot;: &quot;SDD&quot;,
+    &quot;isoType&quot;: &quot;PAIN008&quot;,
+    &quot;transactionDate&quot;: &quot;20251105&quot;,
+    &quot;s3fileName&quot;: &quot;FromRebellApp/DB/SDD/PAIN008/20251105/SDD_PAIN008_20251105055345864.xml&quot;,
+    &quot;extensionInfo&quot;: {
+        
+    }
+}    </pre>
+    </div>
+
+    <h4>Headers</h4>
+    <div>
+            <div>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsiYmFua2luZy1nYXRld2F5LWJhY2tlbmQiXSwic2NvcGUiOlsicmVhZCIsIndyaXRlIiwib3BlbmlkIl0sImV4cCI6MTc2MjU4MTIyNSwiYXV0aG9yaXRpZXMiOlsiVVNFUiJdLCJqdGkiOiIzODIxOGVlYS0xMzA0LTQxZGItOGIxMC1lYWJiNzIwNGMzOTkiLCJjbGllbnRfaWQiOiJhcHAtdWF0In0.lqjepimeXrY0gc_qTMnTOal2tdhiIR8L9bEIRQJBk10</div>
+            <div>x-request-id: 5c79bccc-6e6f-448e-b4ec-1c49c85d7fcd</div>
+            <div>Accept: */*</div>
+            <div>x-request-time: 1762322026892</div>
+            <div>x-test-tag: false</div>
+            <div>Content-Type: application/json</div>
+    </div>
+
+
+
+    <h4>Curl</h4>
+    <div>
+        curl -v -X POST &#39;https://xaplus-banking-gateway-uat.rebellapp.com/api/notify/file-upload&#39; -H &#39;Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOlsiYmFua2luZy1nYXRld2F5LWJhY2tlbmQiXSwic2NvcGUiOlsicmVhZCIsIndyaXRlIiwib3BlbmlkIl0sImV4cCI6MTc2MjU4MTIyNSwiYXV0aG9yaXRpZXMiOlsiVVNFUiJdLCJqdGkiOiIzODIxOGVlYS0xMzA0LTQxZGItOGIxMC1lYWJiNzIwNGMzOTkiLCJjbGllbnRfaWQiOiJhcHAtdWF0In0.lqjepimeXrY0gc_qTMnTOal2tdhiIR8L9bEIRQJBk10&#39; -H &#39;x-request-id: 5c79bccc-6e6f-448e-b4ec-1c49c85d7fcd&#39; -H &#39;Accept: */*&#39; -H &#39;x-request-time: 1762322026892&#39; -H &#39;x-test-tag: false&#39; -H &#39;Content-Type: application/json&#39; -d &#39;{
+    &quot;target&quot;: &quot;DB&quot;,
+    &quot;type&quot;: &quot;SDD&quot;,
+    &quot;isoType&quot;: &quot;PAIN008&quot;,
+    &quot;transactionDate&quot;: &quot;20251105&quot;,
+    &quot;s3fileName&quot;: &quot;FromRebellApp/DB/SDD/PAIN008/20251105/SDD_PAIN008_20251105055345864.xml&quot;,
+    &quot;extensionInfo&quot;: {
+        
+    }
+}&#39;
+    </div>
+

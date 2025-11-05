@@ -1,0 +1,101 @@
+{
+  "uid" : "aef3547edda775c3",
+  "name" : "notifySDD",
+  "fullName" : "com.rebellag.gateway.tests.FlowSDDTest.notifySDD",
+  "historyId" : "fedb1df5263a51d0919b43d6774e94fc",
+  "time" : {
+    "start" : 1762334111130,
+    "stop" : 1762334111854,
+    "duration" : 724
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "setup",
+    "time" : {
+      "start" : 1762334106346,
+      "stop" : 1762334106529,
+      "duration" : 183
+    },
+    "description" : "",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "45451b7ee50476b0",
+      "name" : "Request",
+      "source" : "45451b7ee50476b0.html",
+      "type" : "text/html",
+      "size" : 2249
+    }, {
+      "uid" : "a98e53a11c36740",
+      "name" : "HTTP/1.1 200 ",
+      "source" : "a98e53a11c36740.html",
+      "type" : "text/html",
+      "size" : 866
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : true,
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "testClass",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "notifySDD"
+  }, {
+    "name" : "parentSuite",
+    "value" : "BankingGateway SDD Suite"
+  }, {
+    "name" : "suite",
+    "value" : "Full SDD Flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "host",
+    "value" : "Raghav_Global"
+  }, {
+    "name" : "thread",
+    "value" : "9596@Raghav_Global.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "testng"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "envFile",
+    "value" : "src/test/resources/uat-sdd.env.json"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "aef3547edda775c3.json",
+  "parameterValues" : [ "src/test/resources/uat-sdd.env.json" ]
+}

@@ -1,0 +1,5 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Nov 05 14:55:05 IST 2025","Wed Nov 05 14:55:05 IST 2025","699","BankingGateway SDD Suite","Full SDD Flow","com.rebellag.gateway.tests.FlowSDDTest","com.rebellag.gateway.tests.FlowSDDTest","notifySDD","notifySDD",""
+"passed","Wed Nov 05 14:54:57 IST 2025","Wed Nov 05 14:55:03 IST 2025","6286","BankingGateway SDD Suite","Full SDD Flow","com.rebellag.gateway.tests.FlowSDDTest","com.rebellag.gateway.tests.FlowSDDTest","obtainToken","obtainToken",""
+"passed","Wed Nov 05 14:55:05 IST 2025","Wed Nov 05 14:55:06 IST 2025","723","BankingGateway SDD Suite","Full SDD Flow","com.rebellag.gateway.tests.FlowSDDTest","com.rebellag.gateway.tests.FlowSDDTest","downloadViaPost","downloadViaPost",""
+"passed","Wed Nov 05 14:55:03 IST 2025","Wed Nov 05 14:55:05 IST 2025","1429","BankingGateway SDD Suite","Full SDD Flow","com.rebellag.gateway.tests.FlowSDDTest","com.rebellag.gateway.tests.FlowSDDTest","uploadPain008","uploadPain008",""

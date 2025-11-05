@@ -1,0 +1,79 @@
+{
+  "uid" : "54c8e1b933164b38",
+  "name" : "obtainToken",
+  "fullName" : "com.rebellag.gateway.tests.FlowSDDTest.obtainToken",
+  "historyId" : "a1c5c8edab9e484499011e3a7f3b6964",
+  "time" : {
+    "start" : 1762330001085,
+    "stop" : 1762330003633,
+    "duration" : 2548
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "beforeStages" : [ {
+    "name" : "setup",
+    "time" : {
+      "start" : 1762330000895,
+      "stop" : 1762330001048,
+      "duration" : 153
+    },
+    "description" : "",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "hasContent" : false,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false
+  } ],
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "package",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "testClass",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "testMethod",
+    "value" : "obtainToken"
+  }, {
+    "name" : "parentSuite",
+    "value" : "BankingGateway SDD Suite"
+  }, {
+    "name" : "suite",
+    "value" : "Full SDD Flow"
+  }, {
+    "name" : "subSuite",
+    "value" : "com.rebellag.gateway.tests.FlowSDDTest"
+  }, {
+    "name" : "host",
+    "value" : "Raghav_Global"
+  }, {
+    "name" : "thread",
+    "value" : "24052@Raghav_Global.main(1)"
+  }, {
+    "name" : "framework",
+    "value" : "testng"
+  }, {
+    "name" : "language",
+    "value" : "java"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ {
+    "name" : "envFile",
+    "value" : "src/test/resources/uat-sdd.env.json"
+  } ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ ]
+  },
+  "source" : "54c8e1b933164b38.json",
+  "parameterValues" : [ "src/test/resources/uat-sdd.env.json" ]
+}

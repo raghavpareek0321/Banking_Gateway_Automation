@@ -13,7 +13,7 @@ import java.nio.file.Path;
 
 import static io.restassured.RestAssured.given;
 
-public class FlowSDDTest {
+public class FlowSDDTest extends BaseTest {
 
     private Env env;
     private Api api;
@@ -24,7 +24,6 @@ public class FlowSDDTest {
         this.env = Env.fromFile(envFile);
         this.api = new Api(env);
 
-        // Ensure tx_date
         if (env.get("tx_date") == null || env.get("tx_date").isEmpty()) {
             env.set("tx_date", TimeAndIds.utcTxDateYYYYMMDD());
         }
@@ -32,12 +31,15 @@ public class FlowSDDTest {
 
     @Test(priority = 1)
     public void obtainToken() {
+        step("Obtain OAuth token");
         String token = api.obtainToken();
         Assert.assertNotNull(token, "access token null");
     }
 
     @Test(priority = 2)
     public void uploadPain008() throws Exception {
+        step("Upload SDD pain.008 to S3 via gateway");
+
         String token = env.get("access_token");
         Assert.assertNotNull(token, "Token must be set by obtainToken");
 
@@ -50,11 +52,10 @@ public class FlowSDDTest {
         String s3key = String.format("FromRebellApp/%s/%s/%s/%s/%s", target, pay, iso, txDate, fileLeaf);
         env.set("s3_key", s3key);
 
-        // pick sample file
         File xml = new File("sample-files/SDD_PAIN008_sample.xml");
         Assert.assertTrue(xml.exists(), "Sample file missing: " + xml.getAbsolutePath());
 
-        var resp = given()
+        var resp = given().filter(allureFilter())
                 .baseUri(env.get("base_url"))
                 .contentType("application/xml")
                 .header("Authorization", "Bearer " + token)
@@ -68,10 +69,13 @@ public class FlowSDDTest {
 
         int code = resp.jsonPath().getInt("code");
         Assert.assertEquals(code, 0, "Upload response code");
+        attachResponse(resp);
     }
 
     @Test(priority = 3, dependsOnMethods = "uploadPain008")
     public void notifySDD() {
+        step("Notify file-upload for SDD");
+
         String token = env.get("access_token");
         String s3key = env.get("s3_key");
         String txDate = env.get("tx_date");
@@ -79,9 +83,12 @@ public class FlowSDDTest {
         String uuid = TimeAndIds.uuid();
         String epoch = TimeAndIds.epochMillis();
 
-        var body = String.format("{\"target\":\"DB\",\"type\":\"SDD\",\"isoType\":\"PAIN008\",\"transactionDate\":\"%s\",\"s3fileName\":\"%s\",\"extensionInfo\":{}}", txDate, s3key);
+        var body = String.format(
+            "{\"target\":\"DB\",\"type\":\"SDD\",\"isoType\":\"PAIN008\",\"transactionDate\":\"%s\",\"s3fileName\":\"%s\",\"extensionInfo\":{}}",
+            txDate, s3key
+        );
 
-        var resp = given()
+        var resp = given().filter(allureFilter())
                 .baseUri(env.get("base_url"))
                 .contentType(ContentType.JSON)
                 .header("Authorization", "Bearer " + token)
@@ -97,24 +104,30 @@ public class FlowSDDTest {
 
         int code = resp.jsonPath().getInt("code");
         Assert.assertEquals(code, 0, "Notify response code");
+        attachResponse(resp);
     }
 
     @Test(priority = 4, dependsOnMethods = "notifySDD")
     public void downloadViaPost() {
+        step("Download uploaded file via POST");
+
         String token = env.get("access_token");
         String s3key = env.get("s3_key");
 
         var body = String.format("{\"s3fileName\":\"%s\"}", s3key);
 
-        given()
+        var resp = given().filter(allureFilter())
                 .baseUri(env.get("base_url"))
                 .contentType(ContentType.JSON)
                 .header("Authorization", "Bearer " + token)
                 .body(body)
                 .when()
                 .post("/rest/aws/download")
-                .then().log().body()
-                .statusCode(200);
+                .then().log().all()
+                .statusCode(200)
+                .extract().response();
+
+        attachResponse(resp);
     }
 
     private static String defaultIfBlank(String v, String d) {

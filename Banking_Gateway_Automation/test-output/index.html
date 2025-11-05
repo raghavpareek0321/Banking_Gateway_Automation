@@ -180,6 +180,9 @@
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
 &lt;suite name=&quot;BankingGateway SDD Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
   &lt;parameter name=&quot;envFile&quot; value=&quot;src/test/resources/uat-sdd.env.json&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;io.qameta.allure.testng.AllureTestNg&quot;/&gt;
+  &lt;/listeners&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Full SDD Flow&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;com.rebellag.gateway.tests.FlowSDDTest&quot;/&gt;
@@ -226,19 +229,19 @@ data.addRows(4);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'obtainToken')
 data.setCell(0, 2, 'com.rebellag.gateway.tests.FlowSDDTest')
-data.setCell(0, 3, 2910);
+data.setCell(0, 3, 3358);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'uploadPain008')
 data.setCell(1, 2, 'com.rebellag.gateway.tests.FlowSDDTest')
-data.setCell(1, 3, 770);
+data.setCell(1, 3, 957);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'notifySDD')
+data.setCell(2, 1, 'downloadViaPost')
 data.setCell(2, 2, 'com.rebellag.gateway.tests.FlowSDDTest')
-data.setCell(2, 3, 736);
+data.setCell(2, 3, 665);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'downloadViaPost')
+data.setCell(3, 1, 'notifySDD')
 data.setCell(3, 2, 'com.rebellag.gateway.tests.FlowSDDTest')
-data.setCell(3, 3, 724);
+data.setCell(3, 3, 658);
 window.suiteTableData['BankingGateway_SDD_Suite']= { tableData: data, tableDiv: 'times-div-BankingGateway_SDD_Suite'}
 return data;
 }
@@ -276,19 +279,19 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">obtainToken</span>
-                <span class="method-start">178 ms</span>
+                <span class="method-start">186 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">uploadPain008</span>
-                <span class="method-start">3094 ms</span>
+                <span class="method-start">3604 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">notifySDD</span>
-                <span class="method-start">3870 ms</span>
+                <span class="method-start">4568 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">downloadViaPost</span>
-                <span class="method-start">4608 ms</span>
+                <span class="method-start">5229 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

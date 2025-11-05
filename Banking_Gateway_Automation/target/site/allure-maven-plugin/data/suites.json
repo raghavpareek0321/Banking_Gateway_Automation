@@ -1,0 +1,69 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "BankingGateway SDD Suite",
+    "children" : [ {
+      "name" : "Full SDD Flow",
+      "children" : [ {
+        "name" : "com.rebellag.gateway.tests.FlowSDDTest",
+        "children" : [ {
+          "name" : "obtainToken",
+          "uid" : "ef686249ce93eb21",
+          "parentUid" : "eb519891b28d2505a91b51227fda90dd",
+          "status" : "passed",
+          "time" : {
+            "start" : 1762334697178,
+            "stop" : 1762334703464,
+            "duration" : 6286
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ "src/test/resources/uat-sdd.env.json" ]
+        }, {
+          "name" : "uploadPain008",
+          "uid" : "172129caf41838db",
+          "parentUid" : "eb519891b28d2505a91b51227fda90dd",
+          "status" : "passed",
+          "time" : {
+            "start" : 1762334703603,
+            "stop" : 1762334705032,
+            "duration" : 1429
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ "src/test/resources/uat-sdd.env.json" ]
+        }, {
+          "name" : "notifySDD",
+          "uid" : "9575ba7097bb29b1",
+          "parentUid" : "eb519891b28d2505a91b51227fda90dd",
+          "status" : "passed",
+          "time" : {
+            "start" : 1762334705047,
+            "stop" : 1762334705746,
+            "duration" : 699
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ "src/test/resources/uat-sdd.env.json" ]
+        }, {
+          "name" : "downloadViaPost",
+          "uid" : "254a40f91ad5a048",
+          "parentUid" : "eb519891b28d2505a91b51227fda90dd",
+          "status" : "passed",
+          "time" : {
+            "start" : 1762334705754,
+            "stop" : 1762334706477,
+            "duration" : 723
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "parameters" : [ "src/test/resources/uat-sdd.env.json" ]
+        } ],
+        "uid" : "eb519891b28d2505a91b51227fda90dd"
+      } ],
+      "uid" : "fe7e5c02f1b4d329cc2eac08d65bc3a1"
+    } ],
+    "uid" : "247c6f84c72697d95addd0e01c5a9846"
+  } ]
+}

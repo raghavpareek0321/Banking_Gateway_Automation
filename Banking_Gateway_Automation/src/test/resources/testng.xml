@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="BankingGateway SDD Suite" parallel="false">
+  <parameter name="envFile" value="src/test/resources/uat-sdd.env.json"/>
+  <test name="Full SDD Flow">
+    <classes>
+      <class name="com.rebellag.gateway.tests.FlowSDDTest"/>
+    </classes>
+  </test>
+</suite>

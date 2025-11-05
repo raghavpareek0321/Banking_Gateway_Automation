@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.008.001.02">
+  <CstmrDrctDbtInitn>
+    <GrpHdr>
+      <MsgId>SAMPLE-PAIN008-001</MsgId>
+      <CreDtTm>2025-01-01T10:00:00</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <CtrlSum>10.00</CtrlSum>
+      <InitgPty><Nm>REBELLAG QA</Nm></InitgPty>
+    </GrpHdr>
+    <!--Banking gateway File upload is currently mocked this part can be replaced by original pain008 file in the future -->
+  </CstmrDrctDbtInitn>
+</Document>
